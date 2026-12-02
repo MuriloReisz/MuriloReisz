@@ -179,19 +179,21 @@ Full write-ups — the problem, the approach, and what actually moved — live a
 **Delivered work** — the engagements behind the numbers:
 
 <p>
-  <a href="https://muriloreisz.com/work/cemea-sales-dashboard"><img src="https://img.shields.io/badge/BI-CEMEA_sales_performance_%C2%B7_Apple-2997ff?style=flat-square&labelColor=000000" alt="CEMEA sales dashboard case study" /></a>
-  <a href="https://muriloreisz.com/work/freelance-automation-bi"><img src="https://img.shields.io/badge/AUTOMATION-freelance_automation_%26_BI-2997ff?style=flat-square&labelColor=000000" alt="Freelance automation and BI case study" /></a>
-  <a href="https://muriloreisz.com/work/ocean-drones"><img src="https://img.shields.io/badge/ML-ocean_drones_platform-2997ff?style=flat-square&labelColor=000000" alt="Ocean Drones case study" /></a>
+  <a href="https://muriloreisz.com/work/ai-opportunity-assessment/"><img src="https://img.shields.io/badge/CLAUDE_API-AI_opportunity_assessment_engine-2997ff?style=flat-square&labelColor=000000" alt="AI opportunity assessment engine case study" /></a>
+  <a href="https://muriloreisz.com/work/customer-approval-agent/"><img src="https://img.shields.io/badge/PLAYWRIGHT-customer--approval_agent_pipeline-2997ff?style=flat-square&labelColor=000000" alt="Customer-approval agent pipeline case study" /></a>
+  <a href="https://muriloreisz.com/work/instagram-dm-assistant/"><img src="https://img.shields.io/badge/META_MESSENGER_PLATFORM-guardrailed_Instagram_DM_assistant-2997ff?style=flat-square&labelColor=000000" alt="Guardrailed Instagram DM assistant case study" /></a>
+  <a href="https://muriloreisz.com/work/agent-skills-library/"><img src="https://img.shields.io/badge/CLAUDE_CODE-agent_skills_library_%26_knowledge_sync-2997ff?style=flat-square&labelColor=000000" alt="Agent skills library and knowledge sync case study" /></a>
+  <a href="https://muriloreisz.com/work/vinted-tracker/"><img src="https://img.shields.io/badge/PYTHON-Vinted_Tracker_%C2%B7_reselling_analytics_%26_AI_sales_agent-2997ff?style=flat-square&labelColor=000000" alt="Vinted Tracker case study" /></a>
+  <a href="https://muriloreisz.com/work/job-hunt-pipeline/"><img src="https://img.shields.io/badge/PYTHON-truthful_job--search_pipeline-2997ff?style=flat-square&labelColor=000000" alt="Truthful job-search pipeline case study" /></a>
+  <a href="https://muriloreisz.com/work/blarneykey/"><img src="https://img.shields.io/badge/SWIFT-BlarneyKey_%C2%B7_private%2C_offline_AI_dictation_for_macOS-2997ff?style=flat-square&labelColor=000000" alt="BlarneyKey case study" /></a>
+  <a href="https://muriloreisz.com/work/freelance-automation-bi/"><img src="https://img.shields.io/badge/AUTOMATION-freelance_automation_%26_BI-2997ff?style=flat-square&labelColor=000000" alt="Freelance automation and BI case study" /></a>
+  <a href="https://muriloreisz.com/work/ocean-drones/"><img src="https://img.shields.io/badge/ML-ocean_drones_platform-2997ff?style=flat-square&labelColor=000000" alt="Ocean Drones case study" /></a>
 </p>
 
 **Worked examples** — anonymised composite scenarios rather than named client engagements, written up to show the approach and the reasoning. The figures are illustrative, and the site labels each one as such:
 
 <p>
-  <a href="https://muriloreisz.com/work/clinic-nlp-triage"><img src="https://img.shields.io/badge/NLP-clinic_triage_%C2%B7_96.2%25_%C2%B7_illustrative-0066cc?style=flat-square&labelColor=000000" alt="Clinic NLP triage worked example" /></a>
-  <a href="https://muriloreisz.com/work/churn-early-warning"><img src="https://img.shields.io/badge/ML-churn_scoring_%C2%B7_0.81_AUC_%C2%B7_illustrative-0066cc?style=flat-square&labelColor=000000" alt="Churn scoring worked example" /></a>
-  <a href="https://muriloreisz.com/work/finance-close-automation"><img src="https://img.shields.io/badge/AUTOMATION-close_9d_%E2%86%92_3d_%C2%B7_illustrative-0066cc?style=flat-square&labelColor=000000" alt="Close automation worked example" /></a>
-  <a href="https://muriloreisz.com/work/retail-demand-forecast"><img src="https://img.shields.io/badge/FORECASTING-retail_demand_%C2%B7_illustrative-1d1d1f?style=flat-square&labelColor=000000" alt="Demand forecasting worked example" /></a>
-  <a href="https://muriloreisz.com/work/energy-anomaly-detection"><img src="https://img.shields.io/badge/ANOMALY-energy_detection_%C2%B7_illustrative-1d1d1f?style=flat-square&labelColor=000000" alt="Anomaly detection worked example" /></a>
+  <a href="https://muriloreisz.com/work/drawing-to-cad-automation/"><img src="https://img.shields.io/badge/AI-drawing--to--CAD_conversion_pipeline_%C2%B7_illustrative-0066cc?style=flat-square&labelColor=000000" alt="Drawing-to-CAD conversion pipeline worked example" /></a>
   <a href="https://muriloreisz.com/work"><img src="https://img.shields.io/badge/see_all-muriloreisz.com%2Fwork-1d1d1f?style=flat-square&labelColor=000000" alt="All case studies" /></a>
 </p>
 
