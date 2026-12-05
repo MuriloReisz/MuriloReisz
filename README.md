@@ -57,18 +57,18 @@ Start with a free 30-minute Discovery Call, or come to the free monthly meetup.
 <!-- FEED:START -->
 ```console
 murilo@cork:~$ ls -t ~/cork-ai/blog | head -5
+2026-12-05  [using ai safely]  What to do when AI gets it wrong in front of a customer
+2026-12-04  [automation]  Quote follow-up automation for Irish trades and services: the chase that pays
 2026-12-03  [ai by sector]  AI for cleaning companies in Cork and Munster: quotes, rosters and the phone
 2026-12-02  [ai tools]  How to stop AI writing sounding like AI
 2026-12-01  [using ai safely]  Who owns what AI writes for your business?
-2026-11-05  [ai by sector]  AI for Irish architects and engineering practices
-2026-11-04  [ai by sector]  AI for Irish charities and nonprofits
 ```
 
+- [What to do when AI gets it wrong in front of a customer](https://www.corkaiconsulting.ie/blog/what-to-do-when-ai-gets-it-wrong) · `2026-12-05`
+- [Quote follow-up automation for Irish trades and services: the chase that pays](https://www.corkaiconsulting.ie/blog/quote-follow-up-automation-ireland) · `2026-12-04`
 - [AI for cleaning companies in Cork and Munster: quotes, rosters and the phone](https://www.corkaiconsulting.ie/blog/ai-for-cleaning-companies-cork) · `2026-12-03`
 - [How to stop AI writing sounding like AI](https://www.corkaiconsulting.ie/blog/stop-ai-sounding-like-ai) · `2026-12-02`
 - [Who owns what AI writes for your business?](https://www.corkaiconsulting.ie/blog/who-owns-what-ai-writes) · `2026-12-01`
-- [AI for Irish architects and engineering practices](https://www.corkaiconsulting.ie/blog/ai-for-architects-engineers-ireland) · `2026-11-05`
-- [AI for Irish charities and nonprofits](https://www.corkaiconsulting.ie/blog/ai-for-charities-nonprofits-ireland) · `2026-11-04`
 <!-- FEED:END -->
 
 <p align="center"><img src="https://raw.githubusercontent.com/MuriloReisz/MuriloReisz/main/assets/divider.svg" width="100%" alt="" /></p>
