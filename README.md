@@ -57,18 +57,18 @@ Start with a free 30-minute Discovery Call, or come to the free monthly meetup.
 <!-- FEED:START -->
 ```console
 murilo@cork:~$ ls -t ~/cork-ai/blog | head -5
+2026-12-09  [buying ai]  Your first 90 days with AI, in order
 2026-12-08  [ai by sector]  AI for Irish quantity surveyors: the paperwork, not the measure
 2026-12-07  [using ai safely]  Should you tell customers you use AI?
 2026-12-06  [buying ai]  Training your team on AI in an hour
 2026-12-05  [using ai safely]  What to do when AI gets it wrong in front of a customer
-2026-12-04  [automation]  Quote follow-up automation for Irish trades and services: the chase that pays
 ```
 
+- [Your first 90 days with AI, in order](https://www.corkaiconsulting.ie/blog/first-90-days-with-ai) · `2026-12-09`
 - [AI for Irish quantity surveyors: the paperwork, not the measure](https://www.corkaiconsulting.ie/blog/ai-for-quantity-surveyors-ireland) · `2026-12-08`
 - [Should you tell customers you use AI?](https://www.corkaiconsulting.ie/blog/should-you-tell-customers-you-use-ai) · `2026-12-07`
 - [Training your team on AI in an hour](https://www.corkaiconsulting.ie/blog/ai-training-your-team-one-hour) · `2026-12-06`
 - [What to do when AI gets it wrong in front of a customer](https://www.corkaiconsulting.ie/blog/what-to-do-when-ai-gets-it-wrong) · `2026-12-05`
-- [Quote follow-up automation for Irish trades and services: the chase that pays](https://www.corkaiconsulting.ie/blog/quote-follow-up-automation-ireland) · `2026-12-04`
 <!-- FEED:END -->
 
 <p align="center"><img src="https://raw.githubusercontent.com/MuriloReisz/MuriloReisz/main/assets/divider.svg" width="100%" alt="" /></p>
